@@ -1,0 +1,85 @@
+﻿<Window x:Class="Portfolio.Windows.StudentEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Portfolio.Windows"
+        mc:Ignorable="d"
+      Title="Редактирование студента" Height="600" Width="550" WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="110"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Фамилия:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbFamilia" Grid.Row="0" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Имя:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbImya" Grid.Row="1" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Отчество:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbOtchestvo" Grid.Row="2" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Направление:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbNapravlenie" Grid.Row="3" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Форма обучения:" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <ComboBox x:Name="cmbForma" Grid.Row="4" Grid.Column="1" Margin="5" Height="25">
+            <ComboBoxItem Content="очная" IsSelected="True"/>
+            <ComboBoxItem Content="заочная"/>
+            <ComboBoxItem Content="очно-заочная"/>
+        </ComboBox>
+
+        <TextBlock Text="Группа:" Grid.Row="5" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbGryppa" Grid.Row="5" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Курс:" Grid.Row="6" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <ComboBox x:Name="cmbKyrs" Grid.Row="6" Grid.Column="1" Margin="5" Height="25">
+            <ComboBoxItem Content="1"/>
+            <ComboBoxItem Content="2"/>
+            <ComboBoxItem Content="3"/>
+            <ComboBoxItem Content="4"/>
+            <ComboBoxItem Content="5"/>
+            <ComboBoxItem Content="6"/>
+        </ComboBox>
+
+        <TextBlock Text="Бюджет/Коммерция:" Grid.Row="7" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <ComboBox x:Name="cmbBudget" Grid.Row="7" Grid.Column="1" Margin="5" Height="25">
+            <ComboBoxItem Content="бюджет" IsSelected="True"/>
+            <ComboBoxItem Content="коммерция"/>
+        </ComboBox>
+
+        <TextBlock Text="Телефон:" Grid.Row="8" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbPhone" Grid.Row="8" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Email:" Grid.Row="9" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <TextBox x:Name="tbEmail" Grid.Row="9" Grid.Column="1" Margin="5" Height="25"/>
+
+        <TextBlock Text="Фото:" Grid.Row="10" Grid.Column="0" VerticalAlignment="Center" Margin="5"/>
+        <StackPanel Grid.Row="10" Grid.Column="1" Orientation="Horizontal" Margin="5">
+            <TextBox x:Name="tbFotoPath" Width="250" Height="25" VerticalAlignment="Center"/>
+            <Button x:Name="btnBrowsePhoto" Content="Обзор" Width="70" Margin="5,0,0,0" Click="BrowsePhoto_Click"/>
+            <Button x:Name="btnClearPhoto" Content="Очистить" Width="70" Margin="5,0,0,0" Click="ClearPhoto_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="11" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10,20">
+            <Button x:Name="btnSave" Content="Сохранить" Width="100" Height="35" Margin="10" Click="Save_Click"/>
+            <Button Content="Отмена" Width="100" Height="35" Margin="10" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

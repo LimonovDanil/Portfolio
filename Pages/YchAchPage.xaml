@@ -1,0 +1,62 @@
+﻿<Page x:Class="Portfolio.Pages.YchAchPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Portfolio.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Учебные достижения" Background="LightYellow"
+      Loaded="Page_Loaded">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Учебные достижения" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+        <DataGrid x:Name="dgAchievements" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Тип" Binding="{Binding TypeName}" Width="80"/>
+                <DataGridTextColumn Header="Название" Binding="{Binding Title}" Width="150"/>
+                <DataGridTextColumn Header="Описание" Binding="{Binding Description}" Width="200"/>
+                <DataGridTextColumn Header="Дата получения" Binding="{Binding DateReceived, StringFormat='dd.MM.yyyy'}" Width="100"/>
+                <DataGridCheckBoxColumn Header="Подтверждено" Binding="{Binding IsVerified}" Width="80" IsReadOnly="True"/>
+                <DataGridTemplateColumn Header="Файл" Width="80">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Просмотр" Click="ViewFile_Click" Tag="{Binding FilePath}"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Комментарии" Width="80">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Комм." Click="ShowComments_Click" Tag="{Binding ID}"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn x:Name="colVerify" Header="Верификация" Width="100" Visibility="Collapsed">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Сменить статус" Click="Verify_Click" Tag="{Binding ID}"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <WrapPanel Grid.Row="2" HorizontalAlignment="Center" Margin="0,10">
+            <Button x:Name="btnAdd" Content="Добавить" Width="100" Margin="5" Click="AddAchievement_Click"/>
+            <Button x:Name="btnEdit" Content="Редактировать" Width="100" Margin="5" Click="EditAchievement_Click"/>
+            <Button x:Name="btnDelete" Content="Удалить" Width="100" Margin="5" Click="DeleteAchievement_Click"/>
+            <Button Content="Обновить" Width="100" Margin="5" Click="Refresh_Click"/>
+            <Button Content="Личные данные" Width="130" Margin="5" Click="btnLichDan_Click"/>
+            <Button Content="Официальные документы" Width="150" Margin="5" Click="btnOfDok_Click"/>
+            <Button Content="Внеучебная деятельность" Width="150" Margin="5" Click="btnVneDeya_Click"/>
+            <Button Content="Учебные материалы" Width="150" Margin="5" Click="btnYchMat_Click"/>
+        </WrapPanel>
+    </Grid>
+</Page>

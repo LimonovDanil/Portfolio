@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9297cde8e1a74d92b221f5b582854923" Name="Diagram1" ZoomLevel="84">
+        <EntityTypeShape EntityType="PortfolioDBModel.Commentaries" Width="1.5" PointX="3" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.LichnayaInfo" Width="1.5" PointX="3" PointY="10.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.Logs" Width="1.5" PointX="3" PointY="20.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.OficialnyeDocumenti" Width="1.5" PointX="5.25" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.Roles" Width="1.5" PointX="0.75" PointY="16.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.UserRoles" Width="1.5" PointX="3" PointY="16.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.Users" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.VneychebnayaDeyatelnost" Width="1.5" PointX="5.25" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.YchebnieDostizenia" Width="1.5" PointX="5.25" PointY="13.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PortfolioDBModel.YchebnieMateriali" Width="1.5" PointX="5.25" PointY="17.375" IsExpanded="true" />
+        <AssociationConnector Association="PortfolioDBModel.FK_Comments_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_LichnayaInfo_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_OficDoc_Student" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_Vneych_Student" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_YchebDost_Student" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_YchebMat_Student" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_Logs_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_UserRoles_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="PortfolioDBModel.FK_UserRoles_Users" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
